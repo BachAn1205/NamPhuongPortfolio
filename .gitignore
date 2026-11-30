@@ -23,6 +23,8 @@
 # misc
 .DS_Store
 *.pem
+docx_dump.txt
+parse_docx.py
 
 # debug
 npm-debug.log*
